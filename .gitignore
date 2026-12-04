@@ -1,0 +1,7 @@
+# Build artifacts and OS files
+*.o
+*.elf
+*.hex
+*.bin
+.DS_Store
+Thumbs.db
